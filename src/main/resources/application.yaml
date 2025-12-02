@@ -3,13 +3,12 @@ spring:
     name: batch-processing-demo
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    url: jdbc:mysql://localhost:3306/mickym
+    url: jdbc:mysql://localhost:3306/micky
     username: root
     password: root
   jpa:
     show-sql: true
     hibernate.ddl-auto: update
-    properties.hibernate.dialect: org.hibernate.dialect.Mysql5Dialect
   batch:
     initialize-schema: ALWAYS
     job.enabled: true
